@@ -83,10 +83,9 @@ The best systems are:
 
 ## Connect
 
-- 🔗 LinkedIn — _add link_
-- 📅 Calendly — _add link_
-- 🏢 Stories & Systems LLC — _add link_
-- 📧 Email — _add address_
+- 🔗 [LinkedIn](https://www.linkedin.com/in/davidrunnels/)
+- 📅 [Book a call (Calendly)](https://calendly.com/davidrunnels)
+- 🏢 [Stories & Systems LLC](https://storiessystems.com/)
 
 <!--
 Profile README repo. This file renders on https://github.com/runnelsdev
